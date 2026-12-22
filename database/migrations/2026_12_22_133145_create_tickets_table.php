@@ -12,7 +12,8 @@ return new class extends Migration
             $table->id();
             $table->string('title');
             $table->text('description');
-            $table->string('status')->default('pending');
+            $table->string('priority')->default('normal');
+            $table->string('status')->default('new');
             $table->timestamps();
         });
     }
